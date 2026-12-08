@@ -6,7 +6,7 @@ True expertise is the ability to do the right thing **instantly, without thinkin
 
 # Yunus Emre Ak \~ yemreak
 
-> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
 
 > Something comes — idea, feeling, insight — and goes. What I don't understand feels like it never happened. I build systems not to prevent loss, but to find it again. ~ yemreak
 
